@@ -225,3 +225,6 @@ __marimo__/
 .nextflow/
 .nextflow.log*
 work/
+.nextflow.log*
+results/
+.vscode/
